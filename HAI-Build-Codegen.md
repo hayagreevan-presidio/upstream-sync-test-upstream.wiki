@@ -12,7 +12,7 @@ Based on the GitHub Wiki for the **HAI Code Generator** (presidio-oss), here is 
 
 *New to HAI? Start here:*
 
-* **[[What is HAI?](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/what-is-hai.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/what-is-hai.mdx)** – An overview of the AI assistant's capabilities.
+*[What is HAI?](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/what-is-hai.mdx)* – An overview of the AI assistant's capabilities.
 * **[[Model Selection Guide](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/model-selection-guide.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/model-selection-guide.mdx)** – Help choosing the right LLM for your tasks.
 * **[[Installing HAI](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/installing-hai.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/installing-hai.mdx)** – Step-by-step setup instructions.
 * **[[Task Management in HAI](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/task-management.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/task-management.mdx)** – How to create and track development tasks.
