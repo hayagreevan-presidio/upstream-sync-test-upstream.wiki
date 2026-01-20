@@ -1,126 +1,76 @@
-👋 Welcome to the HAI Build Code Generator Wiki
-HAI Code Generator is an AI assistant for VSCode that leverages your CLI and editor to simplify complex software development tasks. This wiki is your central hub for setup, usage guides, tools, and advanced configurations.
+Based on the GitHub Wiki for the **HAI Code Generator** (presidio-oss), here is the content organized into a clean Markdown file. This includes the direct documentation links provided on the wiki home page.
 
-🏁 Getting Started
-New to HAI? Start here
+---
 
-[What is HAI?](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/getting-started/what-is-hai.mdx)
-[Model Selection Guide](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/getting-started/model-selection-guide.mdx)
-[Installing HAI](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/getting-started/installing-hai.mdx)
-[Task Management in HAI](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/getting-started/task-management.mdx)
-[Context Management](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/getting-started/understanding-context-management.mdx)
-For New Coders
-[For New Coders](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/getting-started/for-new-coders.mdx)
-[Installing Dev Essentials](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/getting-started/installing-dev-essentials.mdx)
-💡 Improving Your Prompting Skills
-Sharpen how you interact with your AI assistant
+# 👋 Welcome to the HAI Code Generator Wiki
 
-[Prompt Engineering Guide](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/prompting/prompt-engineering-guide.mdx)
-[HAI Memory Bank](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/prompting/hai-memory-bank.mdx)
-✨ Features
-Discover what makes your AI assistant powerful
+**HAI Code Generator** is an AI assistant for VSCode that leverages your CLI and editor to simplify complex software development tasks. This wiki serves as the central hub for setup, usage guides, tools, and advanced configurations.
 
-[Auto Approve](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/auto-approve.mdx)
-[Checkpoints](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/checkpoints.mdx)
-[HAI Rules](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/hai-rules.mdx)
-[Drag & Drop](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/drag-and-drop.mdx)
-[Plan & Act](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/plan-and-act.mdx)
-[Workflows](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/slash-commands/workflows.mdx)
-[Focus Chain](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/focus-chain.mdx)
-[Auto Compact](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/auto-compact.mdx)
-[Editing Messages](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/editing-messages.mdx)
-@Mentions
-[Overview](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/at-mentions/overview.mdx)
-[File Mentions](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/at-mentions/file-mentions.mdx)
-[Terminal Mentions](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/at-mentions/terminal-mentions.mdx)
-[Problem Mentions](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/at-mentions/problem-mentions.mdx)
-[Git Mentions](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/at-mentions/git-mentions.mdx)
-[URL Mentions](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/at-mentions/url-mentions.mdx)
-Slash Commands
-[/newtask](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/slash-commands/new-task.mdx)
-[/newrule](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/slash-commands/new-rule.mdx)
-[/smol](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/slash-commands/smol.mdx)
-[/reportbug](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/slash-commands/report-bug.mdx)
-[/deep-planning](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/slash-commands/deep-planning.mdx)
-Commands & Shortcuts
-[Overview](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/commands-and-shortcuts/overview.mdx)
-[Code Commands](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/commands-and-shortcuts/code-commands.mdx)
-[Terminal Integration](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/commands-and-shortcuts/terminal-integration.mdx)
-[Generate Commit Message](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/commands-and-shortcuts/git-integration.mdx)
-[Keyboard Shortcuts](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/features/commands-and-shortcuts/keyboard-shortcuts.mdx)
-🛠️ Exploring HAI Tools
-Understand HAI's unique development tools
+---
 
-[HAI Tools Reference Guide](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/exploring-hai-tools/hai-tools-guide.mdx)
-[New Task Tool](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/exploring-hai-tools/new-task-tool.mdx)
-[Remote Browser Support](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/exploring-hai-tools/remote-browser-support.mdx)
-⚡ Extended Feature Set
-Enhance your development experience with these powerful additions
+## 🏁 Getting Started
 
-[Experts](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/extended-feature-set/experts.mdx)
-[Inline Editing](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/extended-feature-set/inline-edit.mdx)
-[HAI Tasks](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/extended-feature-set/hai-tasks.mdx)
-[File Identification](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/extended-feature-set/file-identification.mdx)
-[Settings Interface](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/extended-feature-set/settings-interface.mdx)
-[COR-Matrix Integration](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/extended-feature-set/cormatrix-integration.md)
-🏢 Enterprise Solutions
-Enterprise-ready features and guidance
+*New to HAI? Start here:*
 
-[Cloud Provider Integration](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/enterprise-solutions/cloud-provider-integration.mdx)
-[Custom Instructions](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/enterprise-solutions/custom-instructions.mdx)
-[MCP Servers](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/enterprise-solutions/mcp-servers.mdx)
-[Security Concerns](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/enterprise-solutions/security-concerns.mdx)
-🌐 MCP Servers
-Everything about managing and using MCP servers
+* **[[What is HAI?](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/what-is-hai.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/what-is-hai.mdx)** – An overview of the AI assistant's capabilities.
+* **[[Model Selection Guide](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/model-selection-guide.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/model-selection-guide.mdx)** – Help choosing the right LLM for your tasks.
+* **[[Installing HAI](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/installing-hai.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/installing-hai.mdx)** – Step-by-step setup instructions.
+* **[[Task Management in HAI](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/task-management.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/task-management.mdx)** – How to create and track development tasks.
+* **[[Context Management](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/understanding-context-management.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/understanding-context-management.mdx)** – Managing how much information the AI sees.
 
-[MCP Overview](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/mcp/mcp-overview.mdx)
-[Adding MCP Servers from GitHub](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/mcp/adding-mcp-servers-from-github.mdx)
-[Configuring MCP Servers](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/mcp/configuring-mcp-servers.mdx)
-[Connecting to a Remote Server](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/mcp/connecting-to-a-remote-server.mdx)
-[MCP Made Easy](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/mcp/mcp-marketplace.mdx)
-[MCP Server Development Protocol](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/mcp/mcp-server-development-protocol.mdx)
-[MCP Transport Mechanisms](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/mcp/mcp-transport-mechanisms.mdx)
-⚙️ Provider Configurations
-Integrate with major providers and frameworks
+### [For New Coders](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/for-new-coders.mdx)
 
-[Anthropic](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/anthropic.mdx)
-AWS Bedrock
-[API Key Authentication](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/aws-bedrock/api-key.mdx)
-[IAM Credentials Authentication](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/aws-bedrock/iam-credentials.mdx)
-[CLI Profile (SSO) Authentication](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/aws-bedrock/cli-profile.mdx)
-[Claude Code](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/claude-code.mdx)
-[GCP Vertex AI](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/gcp-vertex-ai.mdx)
-[LiteLLM & HAI (using Codestral)](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/litellm-and-hai-using-codestral.mdx)
-[VS Code Language Model API](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/vscode-language-model-api.mdx)
-[xAI(Grok)](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/xai-grok.mdx)
-[Mistral](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/mistral-ai.mdx)
-[DeepSeek](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/deepseek.mdx)
-[Groq](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/groq.mdx)
-[Cerebras](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/cerebras.mdx)
-[Doubao](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/doubao.mdx)
-[Fireworks AI](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/fireworks-ai.mdx)
-[Z AI(Zhipu AI)](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/zai.mdx)
-[Ollama](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/ollama.mdx)
-[OpenAI](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/openai.mdx)
-[OpenAI Compatible](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/openai-compatible.mdx)
-[OpenRouter](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/openrouter.mdx)
-[SAP AI Core](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/sap-aicore.mdx)
-[Vercel AI Gateway](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/vercel-ai-gateway.mdx)
-[Requesty](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/provider-config/requesty.mdx)
-💻 Running Models Locally
-Deploy models on your local setup
+* **[For New Coders](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/for-new-coders.mdx)** – Simplified entry point for beginners.
+* **[[Installing Dev Essentials](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/installing-dev-essentials.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/getting-started/installing-dev-essentials.mdx)** – Required tools for a modern dev environment.
 
-[Read Me First](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/running-models-locally/read-me-first.mdx)
-[LM Studio](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/running-models-locally/lm-studio.mdx)
-[Ollama](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/running-models-locally/ollama.mdx)
-🔧 Troubleshooting
-[Terminal Quick Fixes](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/troubleshooting/terminal-quick-fixes.mdx)
-[Terminal Troubleshooting](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/troubleshooting/terminal-integration-guide.mdx)
-ℹ️ More Info
-[Telemetry](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/more-info/telemetry.mdx)
-🔗 Useful Links
-[Experts](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/extended-feature-set/experts.mdx)
-[Experts Contribution Guidelines](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/extended-feature-set/experts-guidelines.mdx)
-[Feature Requests](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/discussions/categories/feature-requests)
-🤝 Contributing
-We welcome contributions to HAI Code Generator! Check out our [open issues](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/issues).
+---
+
+## 💡 Improving Your Prompting Skills
+
+*Sharpen how you interact with your AI assistant:*
+
+* **[[Prompt Engineering Guide](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/prompting/prompt-engineering-guide.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/prompting/prompt-engineering-guide.mdx)** – Best practices for getting better code results.
+* **[[HAI Memory Bank](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/prompting/hai-memory-bank.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/prompting/hai-memory-bank.mdx)** – Using the persistent memory feature.
+
+---
+
+## ✨ Features
+
+*Discover the power of your AI assistant:*
+
+* **[[Auto Approve](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/auto-approve.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/auto-approve.mdx)** – Automating repetitive confirmations.
+* **[Checkpoints](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/checkpoints.mdx)** – Saving progress during complex tasks.
+* **[[HAI Rules](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/hai-rules.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/hai-rules.mdx)** – Defining custom behavior guidelines.
+* **[[Drag & Drop](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/drag-and-drop.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/drag-and-drop.mdx)** – Intuitive interface for file handling.
+* **[[Plan & Act](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/plan-and-act.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/plan-and-act.mdx)** – Structured multi-step execution.
+* **[[Workflows](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/slash-commands/workflows.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/slash-commands/workflows.mdx)** – Automating sequences of tasks.
+* **[[Focus Chain](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/focus-chain.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/focus-chain.mdx)** – Advanced context focusing logic.
+* **[[Auto Compact](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/auto-compact.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/auto-compact.mdx)** – Automatic cleaning of task history.
+* **[[Editing Messages](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/editing-messages.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/editing-messages.mdx)** – Correcting prompts on the fly.
+
+### @Mentions
+
+* [[Overview](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/at-mentions/overview.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/at-mentions/overview.mdx)
+* [[File Mentions](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/at-mentions/file-mentions.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/at-mentions/file-mentions.mdx)
+* [[Terminal Mentions](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/at-mentions/terminal-mentions.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/at-mentions/terminal-mentions.mdx)
+* [[Problem Mentions](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/at-mentions/problem-mentions.mdx)](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/at-mentions/problem-mentions.mdx)
+* [Git Mentions](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/at-mentions/git-mentions.mdx)
+* [Mentions](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/at-mentions/url-mentions.mdx)
+
+### Slash Commands
+
+* **[/newtask](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/slash-commands/new-task.mdx)**
+* **[/newrule](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/slash-commands/new-rule.mdx)**
+* **[/smol](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/slash-commands/smol.mdx)**
+* **[/reportbug](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/slash-commands/report-bug.mdx)**
+* **[/deep-planning](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/slash-commands/deep-planning.mdx)**
+
+---
+
+## ⌨️ Commands & Shortcuts
+
+* **[Overview](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/commands-and-shortcuts/overview.mdx)**
+* **[Code Commands](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/commands-and-shortcuts/code-commands.mdx)**
+* **[Terminal Integration](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/commands-and-shortcuts/terminal-integration.mdx)**
+* **[Generate Commit Message](https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/commands-and-shortcuts/git-integration.mdx)**
+* **[Keyboard Shortcuts](https://www.google.com/search?q=https://github.com/presidio-oss/cline-based-code-generator/blob/main/hai-docs/features/commands-and-shortcuts/keyboard-shortcuts.mdx)**
