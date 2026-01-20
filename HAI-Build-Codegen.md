@@ -167,7 +167,6 @@ Deploy models on your local setup
 
 - [Experts](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/extended-feature-set/experts.mdx)
 - [Experts Contribution Guidelines](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/blob/main/hai-docs/extended-feature-set/experts-guidelines.mdx)
-- [Feature Requests](https://github.com/hayagreevan-presidio/upstream-sync-test-upstream/discussions/categories/feature-requests)
 
 ---
 
